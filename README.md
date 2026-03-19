@@ -23,7 +23,7 @@ ML-Micromilling-UI/
 ├── MLmicromilling\_User\_interface\_for\_Github.ipynb  # Notebook version of the UI
 
 
-````
+```
 
 ---
 
@@ -53,7 +53,7 @@ python src/app.py
 Or open the notebook directly:
 
 ```bash
-jupyter notebook MLmicromilling_User_interface_for_Github.ipynb
+jupyter notebook notebooks/MLmicromilling_UI.ipynb
 ```
 
 ---
