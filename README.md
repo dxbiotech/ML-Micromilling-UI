@@ -30,7 +30,7 @@ ML-Micromilling-UI/
 ## 🔧 Installation
 Clone the repository:
 ```bash
-git clone https://github.com/realalinorouzi/ML-Micromilling-UI.git
+git clone https://github.com/dxbiotech/ML-Micromilling-UI.git
 cd ML-Micromilling-UI
 ````
 
